@@ -2,13 +2,6 @@
 
 ### التحكم في 4 محركات DC باستخدام Arduino Uno وL293D
 
-![Platform](https://img.shields.io/badge/Platform-Arduino%20Uno-00979D?logo=arduino&logoColor=white)
-![Simulation](https://img.shields.io/badge/Simulated%20on-Tinkercad-1DA1F2)
-![Driver](https://img.shields.io/badge/Motor%20Driver-L293D-orange)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
-
------
-
 ### Overview
 
 This project controls four DC motors using an Arduino Uno and an L293D Motor Driver in Tinkercad. The motors execute the required movement sequence: forward, backward, right turn, left turn, and finally stop.
@@ -37,9 +30,6 @@ The right and left turns together represent the required one-minute turning sequ
 The circuit was designed and tested using Tinkercad Circuits.
 
 ![Circuit Screenshot](./circuit_screenshot.png)
-
-**Tinkercad Simulation:**  
-Add the Tinkercad Share link here.
 
 ### Code Structure
 
@@ -93,9 +83,6 @@ The objective of this task is to practice Arduino-based DC motor control using a
 تم تصميم الدائرة واختبارها باستخدام Tinkercad Circuits.
 
 ![صورة الدائرة](./circuit_screenshot.png)
-
-**محاكاة Tinkercad:**  
-ضعي هنا رابط Share من Tinkercad.
 
 ### هيكلة الكود
 
